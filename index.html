@@ -24,16 +24,23 @@
       left: 0;
       width: 100vw;
       height: 100vh;
-      object-fit: cover; /* Llena toda la pantalla recortando los bordes si es necesario */
+      object-fit: cover;
     }
   </style>
 </head>
 <body>
 
-  <video autoplay loop muted playsinline>
-    <source src="video.mp4" type="video/mp4">
+  <video id="bgVideo" autoplay loop muted playsinline preload="auto" controls>
+    <source src="./video.mp4" type="video/mp4">
     Tu navegador no soporta la reproducción de video.
   </video>
+
+  <script>
+    const v = document.getElementById("bgVideo");
+    v.addEventListener("error", () => {
+      console.error("Error de video:", v.error);
+    });
+  </script>
 
 </body>
 </html>
