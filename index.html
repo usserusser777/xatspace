@@ -4,6 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fran (10007)</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+
   <style>
     * {
       margin: 0;
@@ -12,24 +17,28 @@
     }
 
     body {
-      background-color: #000000; /* Fondo general negro */
-      height: 100vh;
+      background-color: #000000;
+      min-height: 100vh;
       display: flex;
-      justify-content: center; /* Centrado horizontal */
-      align-items: center;     /* Centrado vertical */
-      font-family: Arial, Helvetica, sans-serif;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
     }
 
     .texto-gif {
-      font-size: clamp(3rem, 8vw, 6rem); /* Tamaño adaptable y grande */
-      font-weight: bold;
-      
-      /* Reemplaza esta URL por la de tu GIF */
-      background-image: url('https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGhsd2hpZHl0Z2tnenVxYzhmd2JzZWUzbGpzNnNtcWdhZXh1dXhzMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ohs86dQoqozYzTDDW/giphy.gif');
+      font-family: 'Orbitron', sans-serif;
+      /* font-family: 'Michroma', sans-serif; */
+      /* font-family: 'Montserrat', sans-serif; */
+
+      font-size: clamp(2.5rem, 8vw, 6.5rem);
+      font-weight: 900;
+      text-align: center;
+      line-height: 1.1;
+
+      background-image: url('https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGcxYWFhd3VjZnR1MGVwcm5ldmRpMTYycjdhbGdhcnBlM2wxZ2dtayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ohze1qcZ9woSlyvFm/giphy.gif');
       background-size: cover;
       background-position: center;
-      
-      /* Recorta el GIF dentro de las letras */
+
       color: transparent;
       -webkit-background-clip: text;
       background-clip: text;
